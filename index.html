@@ -244,21 +244,21 @@
         enDesc: '3-pole TRS stereo jack engineered for reliable conductivity and assembly.'
       },
       {
-        id: 'audio-63mo', code: 'AH-AP-63MO', file: 'Audio 6.3MO.jpg',
+        id: 'audio-63mo', code: 'AH-AP-63MO', file: 'Audio 6.3MO.png',
         cat: 'AUDIO', size: '6.3mm', poles: 'TS', svg: 'big-ts',
         zhTitle: '音源插頭｜6.3MO', enTitle: 'Audio Plug | 6.3MO',
         zhDesc: '6.3mm 重型單音插頭，展現外殼與內部焊片結構。',
         enDesc: 'Heavy-duty 6.3mm TS mono plug showing housing and solder lugs.'
       },
       {
-        id: 'audio-63st', code: 'AH-AP-63ST', file: 'Audio 6.3ST.jpg',
+        id: 'audio-63st', code: 'AH-AP-63ST', file: 'Audio 6.3ST.png',
         cat: 'AUDIO', size: '6.3mm', poles: 'TRS', svg: 'big-trs',
         zhTitle: '音源插座｜6.3ST', enTitle: 'Audio Jack | 6.3ST',
         zhDesc: '6.3mm 立體音規格，雙焊片精密內部結構展示。',
         enDesc: '6.3mm TRS stereo jack with dual solder lugs for precision assembly.'
       },
       {
-        id: 'dc-jack-mini', code: 'AH-DJ-MINI', file: 'DC Jack Mini.jpg',
+        id: 'dc-jack-mini', code: 'AH-DJ-MINI', file: 'DC Jack Mini.png',
         cat: 'DC POWER', size: 'Mini', poles: 'DC Jack', svg: 'ts-2',
         zhTitle: '直流電源插座｜迷你版', enTitle: 'DC Power Jack | Mini',
         zhDesc: '小型化直流電源插座，含金屬螺紋與外殼結構。',
@@ -279,7 +279,7 @@
         enDesc: '0.7×2.5mm DC power plug with yellow tip, shell, and bare terminal.'
       },
       {
-        id: 'dc-plug-1130', code: 'AH-DP-1130', file: 'DC Plug 1.1x3.0.jpg',
+        id: 'dc-plug-1130', code: 'AH-DP-1130', file: 'DC Plug 1.1x3.0.png',
         cat: 'DC POWER', size: '1.1×3.0mm', poles: 'DC Plug', svg: 'ts-2',
         zhTitle: '直流電源插頭｜1.1 × 3.0', enTitle: 'DC Power Plug | 1.1 × 3.0',
         zhDesc: '1.1×3.0mm 精密直流插頭，支援成套與客製加工。',
@@ -307,21 +307,21 @@
         enDesc: '9mm extended-barrel DC power plug for diverse power equipment.'
       },
       {
-        id: 'gx16-2p8p', code: 'AH-GX16-M', file: 'GX16 2P-8P.png',
+        id: 'gx16-2p8p', code: 'AH-GX16-M', file: 'GX16 male connector 2P～8P .png',
         cat: 'GX16', size: 'GX16', poles: '2P–8P', svg: 'big-trs',
         zhTitle: 'GX16 金屬連接器短型公座｜2P–8P', enTitle: 'GX16 Short Male Receptacle | 2P–8P',
         zhDesc: '金屬螺紋鎖附式航空插頭，提供 2P 至 8P 多種腳位。',
         enDesc: 'Threaded metal aviation connector, short male receptacle (2P–8P).'
       },
       {
-        id: 'gx16-female', code: 'AH-GX16-F', file: 'GX16 Female.png',
+        id: 'gx16-female', code: 'AH-GX16-F', file: 'GX16 female connector 2P～8P .png',
         cat: 'GX16', size: 'GX16', poles: 'Female 2P–8P', svg: 'big-ts',
         zhTitle: 'GX16 金屬連接器長型母頭｜2P–8P', enTitle: 'GX16 Long Female Plug | 2P–8P',
         zhDesc: 'GX16 系列母座零件，支援面板安裝與穩定對接。',
         enDesc: 'GX16 long female plug (2P–8P) for panel mounting and secure mating.'
       },
       {
-        id: 'gx16-set', code: 'AH-GX16-S', file: 'GX16 Male Female.png',
+        id: 'gx16-set', code: 'AH-GX16-S', file: 'GX16 connector 2P～8P .png',
         cat: 'GX16', size: 'GX16', poles: 'Set 2P–8P', svg: 'trs-3',
         zhTitle: 'GX16 金屬連接器公母對接組｜2P–8P', enTitle: 'GX16 Mated Male/Female Set | 2P–8P',
         zhDesc: '成套公母對接組合，方便採購整合與組裝代工。',
@@ -541,7 +541,7 @@
               <div class="relative w-full h-48 rounded-xl overflow-hidden bg-[#F8FAF8] border border-[#E6EFE8] flex items-center justify-center">
                 ${isFb
                   ? `${svgFallback(p.svg)}<span class="absolute bottom-1.5 right-2 text-[9px] font-mono-cli text-[#6B7E70] bg-[#EDF2EE] px-1.5 py-0.5 rounded">${p.file}</span>`
-                  : `<img src="./${p.file}" alt="${title}" onerror="markFailed('${p.id}')" class="w-full h-full object-contain p-3 transition-transform duration-300 hover:scale-105" />`
+                  : `<img src="./${encodeURIComponent(p.file)}" alt="${title}" onerror="markFailed('${p.id}')" class="w-full h-full object-contain p-3 transition-transform duration-300 hover:scale-105" />`
                 }
               </div>
               <h3 class="text-lg font-bold text-[#1E2B22] mt-4">${title}</h3>
