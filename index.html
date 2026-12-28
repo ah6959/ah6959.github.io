@@ -210,22 +210,25 @@
   </div>
 
   <!-- 產品照片放大檢視燈箱 Lightbox -->
-  <div id="imgModal" onclick="if (event.target === this) closeImgModal()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
-    <div class="relative max-w-4xl w-full flex flex-col items-center gap-3">
-      <div class="w-full flex items-center justify-between gap-2">
-        <div class="flex items-center gap-1.5 bg-white/15 backdrop-blur-md rounded-full px-2.5 py-1 text-white text-xs font-bold">
-          <button type="button" onclick="zoomImgBy(-0.25)" aria-label="Zoom out" class="w-7 h-7 rounded-full hover:bg-white/25 flex items-center justify-center text-base cursor-pointer">−</button>
-          <button type="button" onclick="resetImgZoom()" id="imgZoomLabel" title="重設縮放" class="px-2 py-0.5 rounded-full hover:bg-white/25 min-w-[52px] text-center font-mono-cli cursor-pointer">100%</button>
-          <button type="button" onclick="zoomImgBy(0.25)" aria-label="Zoom in" class="w-7 h-7 rounded-full hover:bg-white/25 flex items-center justify-center text-base cursor-pointer">+</button>
+  <div id="imgModal" onclick="if (event.target === this) closeImgModal()" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-5 bg-black/85 backdrop-blur-sm" style="height: 100dvh;">
+    <div class="relative max-w-4xl w-full h-full flex flex-col items-center gap-2.5 sm:gap-3">
+      <div class="shrink-0 w-full flex items-center justify-between gap-2">
+        <div class="flex items-center gap-1 bg-white/15 backdrop-blur-md rounded-full px-2 py-1 text-white text-xs font-bold">
+          <button type="button" onclick="zoomImgBy(-0.25)" aria-label="Zoom out" class="w-9 h-9 rounded-full hover:bg-white/25 active:bg-white/30 flex items-center justify-center text-lg cursor-pointer">−</button>
+          <button type="button" onclick="resetImgZoom()" id="imgZoomLabel" title="重設縮放" class="px-2 py-1 rounded-full hover:bg-white/25 min-w-[54px] text-center font-mono-cli cursor-pointer">100%</button>
+          <button type="button" onclick="zoomImgBy(0.25)" aria-label="Zoom in" class="w-9 h-9 rounded-full hover:bg-white/25 active:bg-white/30 flex items-center justify-center text-lg cursor-pointer">+</button>
         </div>
-        <button type="button" onclick="closeImgModal()" aria-label="Close" class="w-10 h-10 rounded-full bg-white/15 hover:bg-white/30 text-white text-2xl leading-none flex items-center justify-center transition cursor-pointer">&times;</button>
+        <button type="button" id="imgCloseBtn" onclick="closeImgModal()" aria-label="Close" class="px-4 h-10 rounded-full bg-white hover:bg-[#EDF2EE] active:bg-[#DCE6DE] text-[#1E2B22] text-sm font-bold shadow-md flex items-center gap-1.5 transition cursor-pointer">
+          <span aria-hidden="true" class="text-base leading-none">&times;</span>
+          <span id="imgCloseLabel">關閉</span>
+        </button>
       </div>
-      <div id="imgModalViewport" class="w-full h-[75vh] bg-white rounded-2xl p-4 sm:p-6 shadow-2xl flex items-center justify-center overflow-hidden touch-none select-none">
+      <div id="imgModalViewport" class="flex-1 min-h-0 w-full bg-white rounded-2xl p-2 sm:p-5 shadow-2xl flex items-center justify-center overflow-hidden touch-none select-none">
         <img id="imgModalSrc" src="" alt="" draggable="false" class="select-none shrink-0" style="max-width:none;max-height:none;" />
       </div>
-      <div class="text-center space-y-0.5">
+      <div class="shrink-0 text-center space-y-0.5 pb-0.5">
         <div id="imgModalCaption" class="text-white text-sm sm:text-base font-bold tracking-wide"></div>
-        <div id="imgZoomHint" class="text-white/70 text-[11px]"></div>
+        <div id="imgZoomHint" class="text-white/75 text-[11px]"></div>
       </div>
     </div>
   </div>
@@ -616,12 +619,20 @@
     let isDraggingImg = false;
     let dragStartX = 0;
     let dragStartY = 0;
+    const activePointers = new Map();
+    let pinchStartDist = 0;
+    let pinchStartScale = 1;
+    let pinchStartMidX = 0;
+    let pinchStartMidY = 0;
+    let pinchStartTx = 0;
+    let pinchStartTy = 0;
+    let lastTapTime = 0;
 
     function computeImgBaseSize() {
       const img = document.getElementById('imgModalSrc');
       const vp = document.getElementById('imgModalViewport');
       if (!img || !vp || !img.naturalWidth || !img.naturalHeight) return;
-      const pad = 48;
+      const pad = window.innerWidth < 640 ? 20 : 48;
       const maxW = Math.max(120, vp.clientWidth - pad);
       const maxH = Math.max(120, vp.clientHeight - pad);
       const ratio = Math.min(maxW / img.naturalWidth, maxH / img.naturalHeight);
@@ -637,12 +648,19 @@
         imgScale = 1;
         imgTx = 0;
         imgTy = 0;
+      } else if (vp && imgBaseW > 0 && imgBaseH > 0) {
+        const curW = imgBaseW * imgScale;
+        const curH = imgBaseH * imgScale;
+        const maxTx = Math.max(0, (curW - vp.clientWidth) / 2 + 80);
+        const maxTy = Math.max(0, (curH - vp.clientHeight) / 2 + 80);
+        imgTx = Math.min(maxTx, Math.max(-maxTx, imgTx));
+        imgTy = Math.min(maxTy, Math.max(-maxTy, imgTy));
       }
       if (imgBaseW > 0 && imgBaseH > 0) {
         img.style.width = `${Math.round(imgBaseW * imgScale)}px`;
         img.style.height = `${Math.round(imgBaseH * imgScale)}px`;
       }
-      img.style.transform = `translate(${imgTx}px, ${imgTy}px)`;
+      img.style.transform = `translate(${Math.round(imgTx)}px, ${Math.round(imgTy)}px)`;
       if (lbl) lbl.textContent = `${Math.round(imgScale * 100)}%`;
       if (vp) vp.style.cursor = imgScale > 1 ? (isDraggingImg ? 'grabbing' : 'grab') : 'zoom-in';
     }
@@ -663,8 +681,12 @@
     function openImgModal(src, caption) {
       const img = document.getElementById('imgModalSrc');
       const m = document.getElementById('imgModal');
+      activePointers.clear();
+      isDraggingImg = false;
       m.classList.remove('hidden');
       m.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      document.getElementById('imgCloseLabel').textContent = currentLang === 'zh' ? '關閉' : 'Close';
       img.onload = () => {
         resetImgZoom();
       };
@@ -672,16 +694,30 @@
       img.alt = caption;
       document.getElementById('imgModalCaption').textContent = caption;
       document.getElementById('imgZoomHint').textContent = currentLang === 'zh'
-        ? '滾輪可放大縮小（最高 400%）· 放大後可拖曳移動 · 雙擊還原'
-        : 'Scroll wheel to zoom (up to 400%) · Drag to pan · Double-click to reset';
+        ? '雙指／滾輪可放大縮小（最高 400%）· 放大後可拖曳 · 雙擊還原'
+        : 'Pinch or scroll to zoom (up to 400%) · Drag to pan · Double-tap to reset';
       if (img.complete && img.naturalWidth) resetImgZoom();
     }
 
     function closeImgModal() {
+      activePointers.clear();
       isDraggingImg = false;
+      document.body.style.overflow = '';
       const m = document.getElementById('imgModal');
       m.classList.add('hidden');
       m.classList.remove('flex');
+    }
+
+    function startPinchFromPointers() {
+      const pts = Array.from(activePointers.values());
+      if (pts.length < 2) return;
+      pinchStartDist = Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y) || 1;
+      pinchStartScale = imgScale;
+      pinchStartMidX = (pts[0].x + pts[1].x) / 2;
+      pinchStartMidY = (pts[0].y + pts[1].y) / 2;
+      pinchStartTx = imgTx;
+      pinchStartTy = imgTy;
+      isDraggingImg = false;
     }
 
     window.addEventListener('DOMContentLoaded', () => {
@@ -700,28 +736,89 @@
       });
 
       vp.addEventListener('pointerdown', (e) => {
-        if (imgScale <= 1) return;
-        isDraggingImg = true;
-        dragStartX = e.clientX - imgTx;
-        dragStartY = e.clientY - imgTy;
         vp.setPointerCapture(e.pointerId);
-        applyImgTransform();
+        activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+
+        if (activePointers.size === 2) {
+          startPinchFromPointers();
+          return;
+        }
+
+        if (activePointers.size === 1) {
+          if (e.pointerType === 'touch') {
+            const now = Date.now();
+            if (now - lastTapTime < 280) {
+              lastTapTime = 0;
+              if (imgScale > 1) resetImgZoom();
+              else { imgScale = 2; applyImgTransform(); }
+              return;
+            }
+            lastTapTime = now;
+          }
+          if (imgScale > 1) {
+            isDraggingImg = true;
+            dragStartX = e.clientX - imgTx;
+            dragStartY = e.clientY - imgTy;
+            applyImgTransform();
+          }
+        }
       });
 
       vp.addEventListener('pointermove', (e) => {
-        if (!isDraggingImg) return;
-        imgTx = e.clientX - dragStartX;
-        imgTy = e.clientY - dragStartY;
-        applyImgTransform();
+        if (!activePointers.has(e.pointerId)) return;
+        activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+
+        if (activePointers.size >= 2) {
+          const pts = Array.from(activePointers.values());
+          const dist = Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y);
+          const midX = (pts[0].x + pts[1].x) / 2;
+          const midY = (pts[0].y + pts[1].y) / 2;
+          if (pinchStartDist > 0) {
+            imgScale = Math.min(4, Math.max(1, +(pinchStartScale * (dist / pinchStartDist)).toFixed(3)));
+            imgTx = pinchStartTx + (midX - pinchStartMidX);
+            imgTy = pinchStartTy + (midY - pinchStartMidY);
+            applyImgTransform();
+          }
+          return;
+        }
+
+        if (isDraggingImg && activePointers.size === 1) {
+          imgTx = e.clientX - dragStartX;
+          imgTy = e.clientY - dragStartY;
+          applyImgTransform();
+        }
       });
 
-      const endDrag = () => {
-        if (!isDraggingImg) return;
-        isDraggingImg = false;
+      const endPointer = (e) => {
+        activePointers.delete(e.pointerId);
+        if (activePointers.size === 1) {
+          const remaining = Array.from(activePointers.values())[0];
+          if (imgScale > 1) {
+            isDraggingImg = true;
+            dragStartX = remaining.x - imgTx;
+            dragStartY = remaining.y - imgTy;
+          } else {
+            isDraggingImg = false;
+          }
+        } else if (activePointers.size === 0) {
+          isDraggingImg = false;
+        }
         applyImgTransform();
       };
-      vp.addEventListener('pointerup', endDrag);
-      vp.addEventListener('pointercancel', endDrag);
+      vp.addEventListener('pointerup', endPointer);
+      vp.addEventListener('pointercancel', endPointer);
+
+      // Prevent Safari native gesture zoom from interfering inside lightbox
+      vp.addEventListener('gesturestart', (e) => e.preventDefault());
+      vp.addEventListener('gesturechange', (e) => e.preventDefault());
+
+      window.addEventListener('resize', () => {
+        const m = document.getElementById('imgModal');
+        if (m && !m.classList.contains('hidden')) {
+          computeImgBaseSize();
+          applyImgTransform();
+        }
+      });
     });
 
     window.addEventListener('keydown', (e) => {
