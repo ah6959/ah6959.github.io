@@ -559,10 +559,10 @@
                 <span class="bg-[#EDF2EE] text-[#3D5A45] px-2.5 py-1 rounded-lg text-[11px] font-bold">${p.cat}</span>
                 <span class="text-[11px] font-mono-cli text-[#6B7E70]">${p.code}</span>
               </div>
-              <div class="relative w-full h-48 rounded-xl overflow-hidden bg-[#F8FAF8] border border-[#E6EFE8] flex items-center justify-center group">
+              <div class="relative w-full h-52 rounded-xl overflow-hidden bg-white border border-[#E6EFE8] flex items-center justify-center group">
                 ${isFb
                   ? `${svgFallback(p.svg)}<span class="absolute bottom-1.5 right-2 text-[9px] font-mono-cli text-[#6B7E70] bg-[#EDF2EE] px-1.5 py-0.5 rounded">${p.file}</span>`
-                  : `<img src="./${encodeURIComponent(p.file)}" alt="${title}" onclick="openImgModal('./${encodeURIComponent(p.file)}', '${esc(title)} (${p.code})')" onerror="markFailed('${p.id}')" class="w-full h-full object-contain p-3 transition-transform duration-300 group-hover:scale-105 cursor-zoom-in" />
+                  : `<img src="./${encodeURIComponent(p.file)}" alt="${title}" onclick="openImgModal('./${encodeURIComponent(p.file)}', '${esc(title)} (${p.code})')" onerror="markFailed('${p.id}')" class="w-full h-full object-contain p-1 transition-transform duration-300 group-hover:scale-105 cursor-zoom-in" />
                      <span class="pointer-events-none absolute bottom-2 right-2 bg-black/55 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity">${currentLang === 'zh' ? '點擊放大' : 'Zoom'}</span>`
                 }
               </div>
