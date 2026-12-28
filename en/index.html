@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>An-Hong Industrial Co. | DC Connector Manufacturer &amp; Connector Assembly OEM in Taiwan</title>
   <meta name="description" content="An-Hong Industrial Co. is a Taiwan-based DC Connector Manufacturer, Audio Connector Supplier, and Connector Assembly OEM specializing in DC Power plugs/jacks, 2.5mm/3.5mm/6.3mm Audio Connectors, and GX16 Circular Connectors with RoHS & REACH compliance support." />
-  <meta name="keywords" content="DC Connector, DC Connector Manufacturer, Audio Connector, Audio Connector Supplier, GX16 Connector, GX16 Circular Connector, OEM Assembly, Connector Assembly OEM, Taiwan Connector Manufacturer, RoHS, REACH, An-Hong Industrial" />
+  <meta name="keywords" content="DC Power Connector, DC Connector Manufacturer, Audio Connector, Audio Connector Supplier, GX16 Connector, GX16 Circular Connector, Connector Supplier, OEM Assembly, Connector Assembly OEM, Custom Connector Manufacturer, Taiwan Connector Supplier, RoHS, REACH, An-Hong Industrial" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#3D5A45" />
   <link rel="canonical" href="https://ah6959.github.io/en/" />
@@ -123,17 +123,30 @@
         </div>
       </a>
 
-      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-[#3D5A45]">
-        <a href="#catalog" class="hover:text-[#1E2B22] transition">Catalog</a>
-        <a href="#process" class="hover:text-[#1E2B22] transition">Capabilities</a>
-        <a href="#faq" class="hover:text-[#1E2B22] transition">FAQ</a>
+      <nav class="hidden md:flex items-center gap-5 text-sm font-semibold text-[#3D5A45]">
+        <a href="./dc-power-connectors/" class="hover:text-[#1E2B22] transition">DC Power</a>
+        <a href="./audio-connectors/" class="hover:text-[#1E2B22] transition">Audio</a>
+        <a href="./gx16-circular-connectors/" class="hover:text-[#1E2B22] transition">GX16</a>
+        <a href="./connector-assembly-oem/" class="hover:text-[#1E2B22] transition">OEM</a>
+        <a href="./guides/" class="hover:text-[#1E2B22] transition">Guides</a>
         <a href="#contact" class="hover:text-[#1E2B22] transition">Contact</a>
       </nav>
 
       <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
-        <a href="../" class="px-2.5 sm:px-3 py-1.5 rounded-lg border border-[#C3D1C6] bg-[#F4F7F4] hover:bg-[#E4ECE5] text-[#2F4A37] text-xs font-bold transition cursor-pointer">
-          繁中
-        </a>
+        <select aria-label="Language" onchange="if(this.value==='zh'){location.href='../'}else if(this.value!=='en'){location.href='../?lang='+encodeURIComponent(this.value)}" class="px-2 sm:px-2.5 py-1.5 rounded-lg border border-[#C3D1C6] bg-[#F4F7F4] hover:bg-[#E4ECE5] text-[#2F4A37] text-xs font-bold transition cursor-pointer outline-none">
+          <option value="zh">繁體中文</option>
+          <option value="en" selected>English</option>
+          <option value="zh-CN">简体中文</option>
+          <option value="ja">日本語</option>
+          <option value="de">Deutsch</option>
+          <option value="es">Español</option>
+          <option value="fr">Français</option>
+          <option value="it">Italiano</option>
+          <option value="ko">한국어</option>
+          <option value="ru">Русский</option>
+          <option value="ar">العربية</option>
+          <option value="pt">Português</option>
+        </select>
         <button onclick="openRfq('')" class="px-3 sm:px-4 py-1.5 rounded-lg bg-[#3D5A45] hover:bg-[#2F4A37] text-white text-xs font-bold shadow-sm transition cursor-pointer whitespace-nowrap">
           RFQ
         </button>
