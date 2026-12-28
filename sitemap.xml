@@ -7,16 +7,30 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ah6959.github.io/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ah6959.github.io/" />
     <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://ah6959.github.io/en/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ah6959.github.io/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ah6959.github.io/en/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ah6959.github.io/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ah6959.github.io/" />
     <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
   </url>
+  <url><loc>https://ah6959.github.io/en/dc-power-connectors/</loc><lastmod>2026-12-28</lastmod><priority>0.9</priority></url>
+  <url><loc>https://ah6959.github.io/en/audio-connectors/</loc><lastmod>2026-12-28</lastmod><priority>0.9</priority></url>
+  <url><loc>https://ah6959.github.io/en/gx16-circular-connectors/</loc><lastmod>2026-12-28</lastmod><priority>0.9</priority></url>
+  <url><loc>https://ah6959.github.io/en/custom-connector-components/</loc><lastmod>2026-12-28</lastmod><priority>0.85</priority></url>
+  <url><loc>https://ah6959.github.io/en/connector-assembly-oem/</loc><lastmod>2026-12-28</lastmod><priority>0.9</priority></url>
+  <url><loc>https://ah6959.github.io/en/guides/</loc><lastmod>2026-12-28</lastmod><priority>0.85</priority></url>
+  <url><loc>https://ah6959.github.io/en/guides/dc-power-connector-overview.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ah6959.github.io/en/guides/dc-plug-and-jack-applications.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ah6959.github.io/en/guides/audio-connector-introduction.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ah6959.github.io/en/guides/gx16-circular-connector-overview.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ah6959.github.io/en/guides/custom-connector-manufacturing.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ah6959.github.io/en/guides/connector-assembly-oem-services.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ah6959.github.io/en/guides/metal-component-processing-capabilities.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ah6959.github.io/en/guides/how-to-submit-connector-rfq.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
 </urlset>
