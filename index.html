@@ -174,12 +174,12 @@
         <input type="hidden" name="_template" value="table" />
         <div>
           <label class="block text-xs font-bold text-[#2F4A37] mb-1" id="lblRfqProduct">詢問產品</label>
-          <input id="rfqProductInput" name="詢問產品" type="text" class="w-full px-3 py-2 text-sm bg-[#F8FAF8] border border-[#C3D1C6] rounded-lg outline-none focus:ring-2 focus:ring-[#3D5A45]" />
+          <input id="rfqProductInput" name="Product" type="text" class="w-full px-3 py-2 text-sm bg-[#F8FAF8] border border-[#C3D1C6] rounded-lg outline-none focus:ring-2 focus:ring-[#3D5A45]" />
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
           <div>
             <label class="block text-xs font-bold text-[#2F4A37] mb-1" id="lblRfqName">聯絡人 / 公司 *</label>
-            <input required name="聯絡人_公司" type="text" class="w-full px-3 py-2 text-sm bg-[#F8FAF8] border border-[#C3D1C6] rounded-lg outline-none focus:ring-2 focus:ring-[#3D5A45]" />
+            <input required name="Contact_Name_Company" type="text" class="w-full px-3 py-2 text-sm bg-[#F8FAF8] border border-[#C3D1C6] rounded-lg outline-none focus:ring-2 focus:ring-[#3D5A45]" />
           </div>
           <div>
             <label class="block text-xs font-bold text-[#2F4A37] mb-1" id="lblRfqEmail">電子信箱 *</label>
@@ -189,16 +189,16 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
           <div>
             <label class="block text-xs font-bold text-[#2F4A37] mb-1" id="lblRfqQty">預計數量 (PCS)</label>
-            <input name="預計數量" type="text" placeholder="e.g. 5,000" class="w-full px-3 py-2 text-sm bg-[#F8FAF8] border border-[#C3D1C6] rounded-lg outline-none focus:ring-2 focus:ring-[#3D5A45]" />
+            <input name="Estimated_Quantity_PCS" type="text" placeholder="e.g. 5,000" class="w-full px-3 py-2 text-sm bg-[#F8FAF8] border border-[#C3D1C6] rounded-lg outline-none focus:ring-2 focus:ring-[#3D5A45]" />
           </div>
           <div>
             <label class="block text-xs font-bold text-[#2F4A37] mb-1" id="lblRfqLink">圖面雲端連結</label>
-            <input name="圖面連結" type="url" placeholder="https://drive.google.com/..." class="w-full px-3 py-2 text-sm bg-[#F8FAF8] border border-[#C3D1C6] rounded-lg outline-none focus:ring-2 focus:ring-[#3D5A45]" />
+            <input name="PDF_CAD_Drawing_Link" type="url" placeholder="https://drive.google.com/..." class="w-full px-3 py-2 text-sm bg-[#F8FAF8] border border-[#C3D1C6] rounded-lg outline-none focus:ring-2 focus:ring-[#3D5A45]" />
           </div>
         </div>
         <div>
           <label class="block text-xs font-bold text-[#2F4A37] mb-1" id="lblRfqNote">規格備註（使用環境／測試與包裝需求）</label>
-          <textarea id="rfqNoteInput" name="規格備註" rows="3" placeholder="例如：室內/戶外使用、中心正極、導通測試、成套包裝、看樣打樣..." class="w-full px-3 py-2 text-sm bg-[#F8FAF8] border border-[#C3D1C6] rounded-lg outline-none focus:ring-2 focus:ring-[#3D5A45]"></textarea>
+          <textarea id="rfqNoteInput" name="Technical_Requirements_Notes" rows="3" placeholder="例如：室內/戶外使用、中心正極、導通測試、成套包裝、看樣打樣..." class="w-full px-3 py-2 text-sm bg-[#F8FAF8] border border-[#C3D1C6] rounded-lg outline-none focus:ring-2 focus:ring-[#3D5A45]"></textarea>
         </div>
         <div class="flex justify-end gap-2 pt-2">
           <button type="button" onclick="closeRfq()" id="btnRfqCancel" class="px-4 py-2 text-xs font-bold border border-[#C3D1C6] text-[#2F4A37] rounded-lg hover:bg-[#F4F7F4] cursor-pointer">取消</button>
@@ -249,51 +249,51 @@
       {
         id: 'audio-25mo', code: 'AH-AP-25MO', file: 'Audio 2.5MO.png',
         cat: 'AUDIO', size: '2.5mm', poles: 'TS', svg: 'ts-2',
-        zhTitle: '音源插頭｜2.5MO', enTitle: 'Audio Plug | 2.5MO',
+        zhTitle: '音源插頭｜2.5MO', enTitle: '2.5mm Mono Audio Plug | 2.5MO',
         zhDesc: '2.5mm 單音規格，護套外殼與裸金屬螺紋端子對照。',
-        enDesc: '2.5mm TS mono plug; molded boot, barrel, and bare threaded terminal shown.'
+        enDesc: '2.5mm TS mono audio plug available with molded boot and bare threaded terminal configurations.'
       },
       {
         id: 'audio-35mo', code: 'AH-AP-35MO', file: 'Audio 3.5MO.png',
         cat: 'AUDIO', size: '3.5mm', poles: 'TS', svg: 'ts-3',
-        zhTitle: '音源插頭｜3.5MO', enTitle: 'Audio Plug | 3.5MO',
+        zhTitle: '音源插頭｜3.5MO', enTitle: '3.5mm Mono Audio Plug | 3.5MO',
         zhDesc: '3.5mm 單音規格，支援護套、圓殼與裸端子三式結構。',
-        enDesc: '3.5mm TS mono plug supporting boot, barrel, and bare terminal options.'
+        enDesc: '3.5mm TS mono plug available with different housing and terminal configurations.'
       },
       {
         id: 'audio-35st', code: 'AH-AP-35ST', file: 'Audio 3.5ST.png',
         cat: 'AUDIO', size: '3.5mm', poles: 'TRS', svg: 'trs-3',
-        zhTitle: '音源插座｜3.5ST', enTitle: 'Audio Jack | 3.5ST',
+        zhTitle: '音源插座｜3.5ST', enTitle: '3.5mm Stereo Audio Jack | 3.5ST',
         zhDesc: '3 極雙黑環立體音規格，導電穩定、組裝精準。',
-        enDesc: '3-pole TRS stereo jack engineered for reliable conductivity and assembly.'
+        enDesc: '3-pole TRS stereo audio connector with dual insulating rings for precision OEM assembly.'
       },
       {
         id: 'audio-63mo', code: 'AH-AP-63MO', file: 'Audio 6.3MO.png',
         cat: 'AUDIO', size: '6.3mm', poles: 'TS', svg: 'big-ts',
-        zhTitle: '音源插頭｜6.3MO', enTitle: 'Audio Plug | 6.3MO',
+        zhTitle: '音源插頭｜6.3MO', enTitle: '6.3mm Mono Audio Plug | 6.3MO',
         zhDesc: '6.3mm 重型單音插頭，展現外殼與內部焊片結構。',
-        enDesc: 'Heavy-duty 6.3mm TS mono plug showing housing and solder lugs.'
+        enDesc: 'Heavy-duty 6.3mm TS mono audio plug with hexagonal housing and internal solder lugs.'
       },
       {
         id: 'audio-63st', code: 'AH-AP-63ST', file: 'Audio 6.3ST.png',
         cat: 'AUDIO', size: '6.3mm', poles: 'TRS', svg: 'big-trs',
-        zhTitle: '音源插座｜6.3ST', enTitle: 'Audio Jack | 6.3ST',
+        zhTitle: '音源插座｜6.3ST', enTitle: '6.3mm Stereo Audio Jack | 6.3ST',
         zhDesc: '6.3mm 立體音規格，雙焊片精密內部結構展示。',
-        enDesc: '6.3mm TRS stereo jack with dual solder lugs for precision assembly.'
+        enDesc: '6.3mm TRS stereo audio connector with dual solder lugs for precision assembly.'
       },
       {
         id: 'dc-jack-mini', code: 'AH-DJ-MINI', file: 'DC Jack Mini.png',
         cat: 'DC POWER', size: 'Mini ∮2.1 / ∮2.5', poles: 'DC Jack', svg: 'ts-2',
         zhTitle: '直流電源插座｜迷你版 ∮2.1 & ∮2.5', enTitle: 'DC Power Jack | Mini ∮2.1 & ∮2.5',
         zhDesc: '小型化直流電源插座，提供 ∮2.1 與 ∮2.5 中心針規格，含金屬螺紋與外殼結構。',
-        enDesc: 'Compact DC power jack available in ∮2.1 and ∮2.5 center pin sizes with threaded metal barrel and housing.'
+        enDesc: 'Compact DC power jack available in ∮2.1 mm and ∮2.5 mm options with threaded metal barrel and housing.'
       },
       {
         id: 'dc-jack', code: 'AH-DJ-PNL', file: 'DC Jack.png',
         cat: 'DC POWER', size: 'Panel ∮2.1 / ∮2.5', poles: 'DC Jack', svg: 'trs-2',
         zhTitle: '直流電源插座｜∮2.1 & ∮2.5', enTitle: 'DC Power Jack | ∮2.1 & ∮2.5',
         zhDesc: '含六角螺帽面板鎖附式直流插座，提供 ∮2.1 與 ∮2.5 中心針規格，安裝穩固。',
-        enDesc: 'Panel-mount DC power jack with hex nut in ∮2.1 and ∮2.5 center pin options for secure installation.'
+        enDesc: 'Panel-mount DC power jack with hex nut in ∮2.1 mm and ∮2.5 mm options for secure installation.'
       },
       {
         id: 'dc-plug-0725', code: 'AH-DP-0725', file: 'DC Plug 0.7x2.5.png',
@@ -333,23 +333,23 @@
       {
         id: 'gx16-2p8p', code: 'AH-GX16-M', file: 'GX16 male connector 2P～8P .png',
         cat: 'GX16', size: 'GX16', poles: '2P–8P', svg: 'big-trs',
-        zhTitle: 'GX16 金屬連接器短型公座｜2P–8P', enTitle: 'GX16 Short Male Receptacle | 2P–8P',
+        zhTitle: 'GX16 金屬連接器短型公座｜2P–8P', enTitle: 'GX16 Short Male Connector | 2P–8P',
         zhDesc: '金屬螺紋鎖附式航空插頭，提供 2P 至 8P 多種腳位。',
-        enDesc: 'Threaded metal aviation connector, short male receptacle (2P–8P).'
+        enDesc: 'GX16 threaded circular metal connector, short male panel-mount style (2P–8P).'
       },
       {
         id: 'gx16-female', code: 'AH-GX16-F', file: 'GX16 female connector 2P～8P .png',
         cat: 'GX16', size: 'GX16', poles: 'Female 2P–8P', svg: 'big-ts',
-        zhTitle: 'GX16 金屬連接器長型母頭｜2P–8P', enTitle: 'GX16 Long Female Plug | 2P–8P',
+        zhTitle: 'GX16 金屬連接器長型母頭｜2P–8P', enTitle: 'GX16 Long Female Connector | 2P–8P',
         zhDesc: 'GX16 系列母座零件，支援面板安裝與穩定對接。',
-        enDesc: 'GX16 long female plug (2P–8P) for panel mounting and secure mating.'
+        enDesc: 'GX16 threaded circular metal connector, long female style (2P–8P) for secure mating.'
       },
       {
         id: 'gx16-set', code: 'AH-GX16-S', file: 'GX16 connector 2P～8P .png',
         cat: 'GX16', size: 'GX16', poles: 'Set 2P–8P', svg: 'trs-3',
-        zhTitle: 'GX16 金屬連接器公母對接組｜2P–8P', enTitle: 'GX16 Mated Male/Female Set | 2P–8P',
+        zhTitle: 'GX16 金屬連接器公母對接組｜2P–8P', enTitle: 'GX16 Male & Female Connector Set | 2P–8P',
         zhDesc: '成套公母對接組合，方便採購整合與組裝代工。',
-        enDesc: 'Matched male and female GX16 set (2P–8P) for streamlined assembly.'
+        enDesc: 'Matched GX16 male and female circular metal connector set (2P–8P) for streamlined assembly.'
       }
     ];
 
@@ -357,55 +357,55 @@
       {
         tag: '01 · PROCUREMENT & COST',
         zhTitle: '採購與成本控制',
-        enTitle: 'Procurement & Cost Control',
+        enTitle: 'Procurement & Cost Management',
         zhItems: [
           '<strong>一站式零件＋組裝整合</strong>：整合配合車床廠、模具廠、射出廠、沖壓廠，減少跨廠對帳與責任歸屬模糊。',
           '<strong>100% 台灣生產製造組裝</strong>：從模具開發、金屬加工、塑膠射出到成品組裝皆由台灣協力體系完成，交期可控、供應鏈風險更低。'
         ],
         enItems: [
-          '<strong>One-Stop Parts & Assembly</strong>: Integrates lathe, mold, injection, and stamping partners to reduce reconciliation and ambiguity.',
-          '<strong>100% Taiwan Manufacturing</strong>: End-to-end Taiwan supply chain with predictable lead times and lower supply-chain risk.'
+          '<strong>One-Stop Sourcing & Assembly Integration</strong>: We coordinate with specialized turning, tooling, injection molding, and stamping partners to streamline supplier coordination and clarify responsibilities across the manufacturing process.',
+          '<strong>Taiwan-Based Manufacturing Network</strong>: End-to-end Taiwan supply chain covering tooling, metal turning, injection molding, and final assembly.'
         ]
       },
       {
         tag: '02 · ENGINEERING & QA',
         zhTitle: '工程與品質可靠度',
-        enTitle: 'Engineering & Quality Reliability',
+        enTitle: 'Engineering & Quality Assurance',
         zhItems: [
           '<strong>符合歐盟 RoHS 與 REACH 兩大環保規範</strong>：原料與製程符合國際環保合規要求，方便導入歐美、醫療、工控與出口專案。',
           '<strong>導通與極性驗證</strong>：出貨前可搭配導通測試、短路檢查與極性標示（中心正極／負極確認）。',
           '<strong>GX16 鎖附穩定性</strong>：金屬螺紋鎖固、抗震動鬆脫與多芯腳位（2P–8P）清楚標示。'
         ],
         enItems: [
-          '<strong>EU RoHS & REACH Compliant</strong>: Meets international environmental standards for export, medical, and industrial projects.',
-          '<strong>Continuity & Polarity Checks</strong>: Optional continuity testing, short checks, and center-positive/negative verification.',
-          '<strong>GX16 Locking Stability</strong>: Threaded metal coupling resists vibration loosening with clear 2P–8P pin markings.'
+          '<strong>RoHS & REACH Compliance Support</strong>: Material and process compliance support for international export, industrial, and electronic projects.',
+          '<strong>Electrical Continuity & Polarity Testing</strong>: Optional continuity testing, short-circuit screening, and center-positive/negative polarity verification.',
+          '<strong>Secure GX16 Threaded Coupling</strong>: Threaded metal locking mechanism resisting vibration loosening with clear 2P–8P pin configurations.'
         ]
       },
       {
         tag: '03 · CUSTOMIZATION',
         zhTitle: '客製化與加工能力',
-        enTitle: 'Customization & Processing',
+        enTitle: 'Customization & Manufacturing Services',
         zhItems: [
           '<strong>成套出貨（Kit / Set）</strong>：如 GX16 公母對接組、插頭＋護套＋螺帽配齊，縮短產線備料工時。',
           '<strong>看圖／看樣打樣</strong>：支援 PDF、CAD 或寄送實體樣品比對。'
         ],
         enItems: [
-          '<strong>Kit / Set Delivery</strong>: Matched GX16 pairs and plug/boot/nut kits that shorten line-side kitting time.',
-          '<strong>Drawing & Sample Prototyping</strong>: Supports PDF, CAD drawings, and physical sample matching.'
+          '<strong>Custom Kitting & Assembly Services</strong>: Matched GX16 connector sets and plug/boot/nut kits to streamline your production line.',
+          '<strong>Drawing-Based & Sample-Based Evaluation</strong>: Supports PDF/CAD drawings and physical sample evaluation or matching.'
         ]
       },
       {
         tag: '04 · LOCAL & EFFICIENCY',
         zhTitle: '在地化與溝通效率',
-        enTitle: 'Local Agility & Transparency',
+        enTitle: 'Local Support & Communication',
         zhItems: [
           '<strong>在地快速溝通與樣品往返</strong>：台南製造與台灣本島零時差溝通，補樣速度更快。',
           '<strong>透明報價資訊</strong>：引導填寫預估數量、使用環境與測試/包裝需求，縮短來回問答次數。'
         ],
         enItems: [
-          '<strong>Fast Local Turnaround</strong>: Zero time-zone friction in Taiwan for rapid revisions and sample exchanges.',
-          '<strong>Clear RFQ Guidance</strong>: Captures quantity, environment, and test/packaging needs upfront for faster quotes.'
+          '<strong>Responsive Local Support & Sample Coordination</strong>: Convenient local communication in Tainan, Taiwan for efficient revisions and sample coordination.',
+          '<strong>Clear RFQ Requirements for Faster Quotation</strong>: Structured inquiry fields for quantity, environment, and testing/packaging needs to speed up quotation.'
         ]
       }
     ];
@@ -440,30 +440,30 @@
         footer: '© 2026 安宏實業社 An-Hong Industrial Co. ｜ 台南市東區長東街41巷2弄35號'
       },
       en: {
-        pageTitle: 'An-Hong Industrial Co. | Precision Connector OEM Assembly',
+        pageTitle: 'An-Hong Industrial Co. | Precision Connector OEM & Assembly Services',
         brand: 'An-Hong Industrial Co.', brandSub: '安宏實業社',
-        navCatalog: 'Catalog', navProcess: 'Strengths', navContact: 'Contact', navRfq: 'RFQ',
-        heroBadge: '100% Made & Assembled in Taiwan: Lathe, Mold, Injection & Stamping',
-        heroTitle: 'OEM Assembly<br />Power · Audio · GX16 Metal Connectors',
-        heroSub: 'Compliant with EU RoHS & REACH Directives',
-        rfq: 'Request a Quote', browse: 'Browse Catalog',
-        stat1: 'Made in Taiwan', stat2Title: 'Partners', stat2: 'Lathe · Mold · Injection · Stamping',
-        stat3Title: 'EU RoHS & REACH Compliant',
-        stat3Desc: 'Continuity & polarity testing · Ready-to-ship kits · Drawing & sample prototyping',
+        navCatalog: 'Catalog', navProcess: 'Capabilities', navContact: 'Contact', navRfq: 'RFQ',
+        heroBadge: 'Manufactured and Assembled in Taiwan: Turning, Tooling, Injection Molding & Stamping',
+        heroTitle: 'OEM Assembly Services<br />Power, Audio & GX16 Circular Metal Connectors',
+        heroSub: 'RoHS & REACH Compliance Support',
+        rfq: 'Request a Quote (RFQ)', browse: 'Browse Product Catalog',
+        stat1: 'Taiwan-Based Manufacturing', stat2Title: 'Capabilities', stat2: 'Turning · Tooling · Injection Molding · Stamping',
+        stat3Title: 'RoHS & REACH Compliance Support',
+        stat3Desc: 'Electrical continuity & polarity testing · Custom kit assembly · Prototype & sample evaluation',
         catHeading: 'Product Catalog', catSub: '',
-        processTitle: 'Core Capabilities & Advantages', processSub: 'Integrated cost control, engineering QA, kit customization, and agile support from Tainan.',
-        ctaTitle: 'Ready for Prototyping or a Quote?',
-        ctaSub: 'Share estimated volume, operating environment, testing/packaging needs, or PDF/CAD links for a fast, accurate quote.',
-        ctaBtn: 'Submit RFQ →',
+        processTitle: 'Core Manufacturing Capabilities', processSub: 'Integrated sourcing & cost management, engineering QA, custom kitting & assembly, and responsive local support from Tainan.',
+        ctaTitle: 'Ready to Discuss Your Project?',
+        ctaSub: 'Share your drawings, specifications, estimated order quantity, and application requirements. Our team will review your needs and provide a tailored quotation.',
+        ctaBtn: 'Request a Quote →',
         contactAddr: '📍 No. 35, Aly. 2, Ln. 41, Changdong St., East Dist., Tainan City, Taiwan',
         contactInfo: '☎ +886-6-267-9515 ｜ ✉ ah6959@gmail.com',
-        rfqTitle: 'Request for Quote (RFQ)',
-        rfqHint: 'Include estimated quantity, operating environment, testing/packaging requirements, or a PDF/CAD cloud link.',
+        rfqTitle: 'Request a Quote (RFQ)',
+        rfqHint: 'Include estimated quantity, operating environment, testing/packaging requirements, or a PDF / CAD drawing link.',
         rfqProd: 'Product', rfqName: 'Contact Name / Company *', rfqEmail: 'Email Address *',
-        rfqQty: 'Estimated Qty (PCS)', rfqLink: 'Drawing Cloud Link (PDF / CAD)',
-        rfqNote: 'Specifications & Notes (Environment, Testing & Packaging)',
-        rfqNotePh: 'e.g., indoor/outdoor use, center-positive polarity, continuity test, kitted packaging, sample matching...',
-        rfqCancel: 'Cancel', rfqSend: 'Send RFQ',
+        rfqQty: 'Estimated Quantity (PCS)', rfqLink: 'PDF / CAD Drawing Link',
+        rfqNote: 'Technical Requirements & Notes',
+        rfqNotePh: 'e.g., indoor/outdoor use, center-positive polarity, continuity testing, custom kitting, sample evaluation / matching...',
+        rfqCancel: 'Cancel', rfqSend: 'Submit RFQ',
         rfqOk: 'RFQ submitted successfully. We have received your inquiry and will respond shortly.',
         footer: '© 2026 An-Hong Industrial Co. ｜ No. 35, Aly. 2, Ln. 41, Changdong St., East Dist., Tainan City, Taiwan'
       }
@@ -597,7 +597,7 @@
     function markFailed(id) { if (!failedRel[id]) { failedRel[id] = true; render(); } }
 
     function openRfq(name) {
-      document.getElementById('rfqProductInput').value = name || (currentLang === 'zh' ? '直流 / 音訊 / GX16 連接器組裝代工' : 'DC / Audio / GX16 Connector OEM');
+      document.getElementById('rfqProductInput').value = name || (currentLang === 'zh' ? '直流 / 音訊 / GX16 連接器組裝代工' : 'DC / Audio / GX16 Connector OEM Assembly');
       document.getElementById('rfqForm').classList.remove('hidden');
       document.getElementById('rfqSuccessBox').classList.add('hidden');
       const m = document.getElementById('rfqModal');
