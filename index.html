@@ -221,7 +221,7 @@
         <button type="button" onclick="closeImgModal()" aria-label="Close" class="w-10 h-10 rounded-full bg-white/15 hover:bg-white/30 text-white text-2xl leading-none flex items-center justify-center transition cursor-pointer">&times;</button>
       </div>
       <div id="imgModalViewport" class="w-full h-[75vh] bg-white rounded-2xl p-4 sm:p-6 shadow-2xl flex items-center justify-center overflow-hidden touch-none select-none">
-        <img id="imgModalSrc" src="" alt="" draggable="false" class="max-h-full max-w-full object-contain select-none transition-transform duration-100 ease-out" />
+        <img id="imgModalSrc" src="" alt="" draggable="false" class="select-none shrink-0" style="max-width:none;max-height:none;" />
       </div>
       <div class="text-center space-y-0.5">
         <div id="imgModalCaption" class="text-white text-sm sm:text-base font-bold tracking-wide"></div>
@@ -611,9 +611,23 @@
     let imgScale = 1;
     let imgTx = 0;
     let imgTy = 0;
+    let imgBaseW = 0;
+    let imgBaseH = 0;
     let isDraggingImg = false;
     let dragStartX = 0;
     let dragStartY = 0;
+
+    function computeImgBaseSize() {
+      const img = document.getElementById('imgModalSrc');
+      const vp = document.getElementById('imgModalViewport');
+      if (!img || !vp || !img.naturalWidth || !img.naturalHeight) return;
+      const pad = 48;
+      const maxW = Math.max(120, vp.clientWidth - pad);
+      const maxH = Math.max(120, vp.clientHeight - pad);
+      const ratio = Math.min(maxW / img.naturalWidth, maxH / img.naturalHeight);
+      imgBaseW = Math.round(img.naturalWidth * ratio);
+      imgBaseH = Math.round(img.naturalHeight * ratio);
+    }
 
     function applyImgTransform() {
       const img = document.getElementById('imgModalSrc');
@@ -624,7 +638,11 @@
         imgTx = 0;
         imgTy = 0;
       }
-      img.style.transform = `translate(${imgTx}px, ${imgTy}px) scale(${imgScale})`;
+      if (imgBaseW > 0 && imgBaseH > 0) {
+        img.style.width = `${Math.round(imgBaseW * imgScale)}px`;
+        img.style.height = `${Math.round(imgBaseH * imgScale)}px`;
+      }
+      img.style.transform = `translate(${imgTx}px, ${imgTy}px)`;
       if (lbl) lbl.textContent = `${Math.round(imgScale * 100)}%`;
       if (vp) vp.style.cursor = imgScale > 1 ? (isDraggingImg ? 'grabbing' : 'grab') : 'zoom-in';
     }
@@ -638,21 +656,25 @@
       imgScale = 1;
       imgTx = 0;
       imgTy = 0;
+      computeImgBaseSize();
       applyImgTransform();
     }
 
     function openImgModal(src, caption) {
       const img = document.getElementById('imgModalSrc');
+      const m = document.getElementById('imgModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+      img.onload = () => {
+        resetImgZoom();
+      };
       img.src = src;
       img.alt = caption;
       document.getElementById('imgModalCaption').textContent = caption;
       document.getElementById('imgZoomHint').textContent = currentLang === 'zh'
         ? '滾輪可放大縮小（最高 400%）· 放大後可拖曳移動 · 雙擊還原'
         : 'Scroll wheel to zoom (up to 400%) · Drag to pan · Double-click to reset';
-      resetImgZoom();
-      const m = document.getElementById('imgModal');
-      m.classList.remove('hidden');
-      m.classList.add('flex');
+      if (img.complete && img.naturalWidth) resetImgZoom();
     }
 
     function closeImgModal() {
