@@ -209,6 +209,17 @@
     </div>
   </div>
 
+  <!-- 產品照片放大檢視燈箱 Lightbox -->
+  <div id="imgModal" onclick="if (event.target === this) closeImgModal()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+    <div class="relative max-w-4xl w-full flex flex-col items-center gap-3">
+      <button type="button" onclick="closeImgModal()" aria-label="Close" class="self-end w-10 h-10 rounded-full bg-white/15 hover:bg-white/30 text-white text-2xl leading-none flex items-center justify-center transition cursor-pointer">&times;</button>
+      <div class="w-full bg-white rounded-2xl p-4 sm:p-6 shadow-2xl flex items-center justify-center">
+        <img id="imgModalSrc" src="" alt="" class="max-h-[75vh] max-w-full object-contain select-none" />
+      </div>
+      <div id="imgModalCaption" class="text-white text-sm sm:text-base font-bold text-center tracking-wide"></div>
+    </div>
+  </div>
+
   <script>
     let currentLang = 'zh';
     let currentCat = 'ALL';
@@ -259,17 +270,17 @@
       },
       {
         id: 'dc-jack-mini', code: 'AH-DJ-MINI', file: 'DC Jack Mini.png',
-        cat: 'DC POWER', size: 'Mini', poles: 'DC Jack', svg: 'ts-2',
-        zhTitle: '直流電源插座｜迷你版', enTitle: 'DC Power Jack | Mini',
-        zhDesc: '小型化直流電源插座，含金屬螺紋與外殼結構。',
-        enDesc: 'Compact DC power jack with threaded metal barrel and housing.'
+        cat: 'DC POWER', size: 'Mini ∮2.1 / ∮2.5', poles: 'DC Jack', svg: 'ts-2',
+        zhTitle: '直流電源插座｜迷你版 ∮2.1 & ∮2.5', enTitle: 'DC Power Jack | Mini ∮2.1 & ∮2.5',
+        zhDesc: '小型化直流電源插座，提供 ∮2.1 與 ∮2.5 中心針規格，含金屬螺紋與外殼結構。',
+        enDesc: 'Compact DC power jack available in ∮2.1 and ∮2.5 center pin sizes with threaded metal barrel and housing.'
       },
       {
         id: 'dc-jack', code: 'AH-DJ-PNL', file: 'DC Jack.png',
-        cat: 'DC POWER', size: 'Panel', poles: 'DC Jack', svg: 'trs-2',
-        zhTitle: '直流電源插座', enTitle: 'DC Power Jack',
-        zhDesc: '含六角螺帽面板鎖附式直流插座，安裝穩固。',
-        enDesc: 'Panel-mount DC power jack with hex nut for secure installation.'
+        cat: 'DC POWER', size: 'Panel ∮2.1 / ∮2.5', poles: 'DC Jack', svg: 'trs-2',
+        zhTitle: '直流電源插座｜∮2.1 & ∮2.5', enTitle: 'DC Power Jack | ∮2.1 & ∮2.5',
+        zhDesc: '含六角螺帽面板鎖附式直流插座，提供 ∮2.1 與 ∮2.5 中心針規格，安裝穩固。',
+        enDesc: 'Panel-mount DC power jack with hex nut in ∮2.1 and ∮2.5 center pin options for secure installation.'
       },
       {
         id: 'dc-plug-0725', code: 'AH-DP-0725', file: 'DC Plug 0.7x2.5.png',
@@ -301,10 +312,10 @@
       },
       {
         id: 'dc-plug-9mm', code: 'AH-DP-9MM', file: 'DC Plug 9mm.png',
-        cat: 'DC POWER', size: '9mm', poles: 'DC Plug', svg: 'big-ts',
-        zhTitle: '直流電源插頭｜9mm', enTitle: 'DC Power Plug | 9mm',
-        zhDesc: '9mm 加長型直流電源插頭，適用多類電源設備。',
-        enDesc: '9mm extended-barrel DC power plug for diverse power equipment.'
+        cat: 'DC POWER', size: '9mm / 14mm', poles: 'DC Plug', svg: 'big-ts',
+        zhTitle: '直流電源插頭｜9mm & 14mm', enTitle: 'DC Power Plug | 9mm & 14mm',
+        zhDesc: '9mm 與 14mm 規格直流電源插頭，適用多類電源設備與客製長度需求。',
+        enDesc: '9mm and 14mm barrel DC power plugs for diverse power equipment and custom lengths.'
       },
       {
         id: 'gx16-2p8p', code: 'AH-GX16-M', file: 'GX16 male connector 2P～8P .png',
@@ -538,10 +549,11 @@
                 <span class="bg-[#EDF2EE] text-[#3D5A45] px-2.5 py-1 rounded-lg text-[11px] font-bold">${p.cat}</span>
                 <span class="text-[11px] font-mono-cli text-[#6B7E70]">${p.code}</span>
               </div>
-              <div class="relative w-full h-48 rounded-xl overflow-hidden bg-[#F8FAF8] border border-[#E6EFE8] flex items-center justify-center">
+              <div class="relative w-full h-48 rounded-xl overflow-hidden bg-[#F8FAF8] border border-[#E6EFE8] flex items-center justify-center group">
                 ${isFb
                   ? `${svgFallback(p.svg)}<span class="absolute bottom-1.5 right-2 text-[9px] font-mono-cli text-[#6B7E70] bg-[#EDF2EE] px-1.5 py-0.5 rounded">${p.file}</span>`
-                  : `<img src="./${encodeURIComponent(p.file)}" alt="${title}" onerror="markFailed('${p.id}')" class="w-full h-full object-contain p-3 transition-transform duration-300 hover:scale-105" />`
+                  : `<img src="./${encodeURIComponent(p.file)}" alt="${title}" onclick="openImgModal('./${encodeURIComponent(p.file)}', '${esc(title)} (${p.code})')" onerror="markFailed('${p.id}')" class="w-full h-full object-contain p-3 transition-transform duration-300 group-hover:scale-105 cursor-zoom-in" />
+                     <span class="pointer-events-none absolute bottom-2 right-2 bg-black/55 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity">${currentLang === 'zh' ? '點擊放大' : 'Zoom'}</span>`
                 }
               </div>
               <h3 class="text-lg font-bold text-[#1E2B22] mt-4">${title}</h3>
@@ -585,6 +597,29 @@
       m.classList.add('hidden');
       m.classList.remove('flex');
     }
+
+    function openImgModal(src, caption) {
+      const img = document.getElementById('imgModalSrc');
+      img.src = src;
+      img.alt = caption;
+      document.getElementById('imgModalCaption').textContent = caption;
+      const m = document.getElementById('imgModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function closeImgModal() {
+      const m = document.getElementById('imgModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeImgModal();
+        closeRfq();
+      }
+    });
 
     async function handleRfqSubmit(e) {
       e.preventDefault();
