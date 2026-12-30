@@ -44,7 +44,7 @@ window.EXTRA_LANGS = {
       'dc-plug-0725': ['直流电源插头｜0.7 × 2.5', '黄色绝缘头 0.7×2.5mm 规格，含组装外壳与裸端子。'],
       'dc-plug-1130': ['直流电源插头｜1.1 × 3.0', '1.1×3.0mm 精密直流插头，支持成套与定制加工。'],
       'dc-plug-13535': ['直流电源插头｜1.35 × 3.5', '常用 1.35×3.5mm 直流插头，导电稳定、插拔顺畅。'],
-      'dc-plug-40175': ['直流电源插头｜4.0 × 1.75', '常用 4.0×1.75mm 直流插头，结构紧实、接触稳定。'],
+      'dc-plug-40175': ['直流电源插头｜1.75 × 4.0', '常用 1.75×4.0mm 直流插头，结构紧实、接触稳定。'],
       'dc-plug-9mm': ['直流电源插头｜9mm & 14mm', '9mm 与 14mm 规格直流电源插头，适用多类电源设备与定制长度需求。'],
       'gx16-2p8p': ['GX16 金属连接器短型公座｜2P–8P', '金属螺纹锁紧式圆形连接器，提供 2P 至 8P 多种针位。'],
       'gx16-female': ['GX16 金属连接器长型母头｜2P–8P', 'GX16 系列长型母头，支持线端组装与稳定对接。'],
@@ -58,9 +58,9 @@ window.EXTRA_LANGS = {
     ],
     faqs: [
       ['安宏实业社主要提供哪些连接器与 OEM 组装代工服务？', '我们专营 DC 电源插头/插座、2.5/3.5/6.3mm 音频插头及 GX16 圆形金属连接器（2P–8P），整合台湾车床、模具、注塑与冲压协作厂提供一站式 OEM 组装。'],
-      ['支持哪些常见 DC 电源与音频规格尺寸？', 'DC 插头涵盖 0.7×2.5、1.1×3.0、1.35×3.5、4.0×1.75 及 9mm/14mm；DC 插座提供面板式与迷你版（Ø2.1 & Ø2.5）；音频插头涵盖 2.5MO、3.5MO、3.5ST、6.3MO、6.3ST。'],
+      ['支持哪些常见 DC 电源与音频规格尺寸？', 'DC 插头涵盖 0.7×2.5、1.1×3.0、1.35×3.5、1.75×4.0 及 9mm/14mm；DC 插座提供面板式与迷你版（Ø2.1 & Ø2.5）；音频插头涵盖 2.5MO、3.5MO、3.5ST、6.3MO、6.3ST。'],
       ['是否支持看图打样、样品比对与成套出货？', '支持。欢迎提供 PDF/CAD 图纸或寄送实体样品评估，亦可提供 GX16 公母对接组或插头＋护套＋螺母成套分装。'],
-      ['是否支持欧盟 RoHS / REACH 合规与出货检验？', '提供 RoHS 与 REACH 环保合规支持，并可依需求搭配导通测试、短路筛检与极性验证。'],
+      ['是否支持欧盟 RoHS / REACH 合规文件与出货检验？', '可协助向供应商索取与汇总 RoHS／REACH 合规文件（依供应商提供情况供客户查验），并可依需求搭配导通测试、短路筛检与极性验证。'],
       ['询价（RFQ）时提供哪些资料能最快获得报价？', '请提供目标型号或 PDF/CAD 图纸链接、预估数量（PCS）、使用环境及测试/包装需求，我们将尽快回复报价。']
     ]
   },
@@ -108,7 +108,7 @@ window.EXTRA_LANGS = {
       'dc-plug-0725': ['DC 電源プラグ｜0.7 × 2.5', '黄色絶縁先端部付き 0.7×2.5mm DC プラグ。外殻および裸端子構成。'],
       'dc-plug-1130': ['DC 電源プラグ｜1.1 × 3.0', '精密 1.1×3.0mm DC 電源プラグ。キット梱包およびカスタム OEM 組立対応。'],
       'dc-plug-13535': ['DC 電源プラグ｜1.35 × 3.5', '標準 1.35×3.5mm DC 電源プラグ。安定した嵌合と接触性を確保。'],
-      'dc-plug-40175': ['DC 電源プラグ｜4.0 × 1.75', '標準 4.0×1.75mm DC 電源プラグ。堅牢なハウジングと安定した通電構造。'],
+      'dc-plug-40175': ['DC 電源プラグ｜1.75 × 4.0', '標準 1.75×4.0mm DC 電源プラグ。堅牢なハウジングと安定した通電構造。'],
       'dc-plug-9mm': ['DC 電源プラグ｜9mm & 14mm', '9mm および 14mm バレル長 DC 電源プラグ。各種電源機器・特注長に対応。'],
       'gx16-2p8p': ['GX16 丸型金属コネクタ ショートタイプ・オス｜2P–8P', 'ねじ式ロック機構を採用した GX16 パネル取付型ショートタイプ・オス（2P–8P）。'],
       'gx16-female': ['GX16 丸型金属コネクタ ロングタイプ・メス｜2P–8P', 'ねじ式ロック機構を採用した GX16 ロングタイプ・メス（2P–8P）。'],
@@ -172,7 +172,7 @@ window.EXTRA_LANGS = {
       'dc-plug-0725': ['DC-Stromstecker | 0,7 × 2,5', '0,7×2,5 mm DC-Stecker mit gelber Isolierspitze, Gehäuse und blankem Kontakt.'],
       'dc-plug-1130': ['DC-Stromstecker | 1,1 × 3,0', 'Präziser 1,1×3,0 mm DC-Stecker für Kits und kundenspezifische OEM-Montage.'],
       'dc-plug-13535': ['DC-Stromstecker | 1,35 × 3,5', 'Standard 1,35×3,5 mm DC-Stecker für sichere Steckverbindung und Kontaktierung.'],
-      'dc-plug-40175': ['DC-Stromstecker | 4,0 × 1,75', 'Standard 4,0×1,75 mm DC-Stecker mit stabilem Gehäuse und sicherem Kontakt.'],
+      'dc-plug-40175': ['DC-Stromstecker | 1,75 × 4,0', 'Standard 1,75×4,0 mm DC-Stecker mit stabilem Gehäuse und sicherem Kontakt.'],
       'dc-plug-9mm': ['DC-Stromstecker | 9 mm & 14 mm', 'DC-Stecker mit 9 mm und 14 mm Schaftlänge für vielseitige Stromversorgungen.'],
       'gx16-2p8p': ['GX16 Kurzer Stecker (Male) | 2P–8P', 'GX16-Rundsteckverbinder mit Schraubverriegelung, kurze Einbauversion (2P–8P).'],
       'gx16-female': ['GX16 Kabelkupplung lang (Female) | 2P–8P', 'GX16-Rundsteckverbinder, lange Kupplungsversion (2P–8P) für sichere Verbindung.'],
@@ -180,7 +180,7 @@ window.EXTRA_LANGS = {
     },
     pillars: [
       ['Beschaffung & Kostenmanagement', '<strong>One-Stop-Sourcing & Montage</strong>: Koordination spezialisierter Partner für Drehen, Werkzeugbau, Spritzguss und Stanzen.', '<strong>Fertigungsnetzwerk Taiwan</strong>: Durchgängige Lieferkette von der Form bis zur Endmontage.'],
-      ['Technik & Qualitätssicherung', '<strong>RoHS- & REACH-Unterstützung</strong>: Konformitätsunterstützung für Export- und Industrieprojekte.', '<strong>Durchgangs- & Polaritätsprüfung</strong>: Optionale elektrische Prüfung vor dem Versand.', '<strong>Sichere GX16-Schraubverriegelung</strong>: Vibrationsfeste Metallverschraubung (2P–8P).'],
+      ['Technik & Qualitätssicherung', '<strong>RoHS- & REACH-Konformitätsdokumentation</strong>: Unterstützung bei der Anforderung und Bereitstellung von Lieferantendokumenten (je nach Verfügbarkeit).', '<strong>Durchgangs- & Polaritätsprüfung</strong>: Optionale elektrische Prüfung vor dem Versand.', '<strong>Sichere GX16-Schraubverriegelung</strong>: Vibrationsfeste Metallverschraubung (2P–8P).'],
       ['Kundenspezifische Fertigung', '<strong>Custom Kitting & Montage</strong>: Abgestimmte GX16-Sets und Stecker-/Tüllen-/Muttern-Kits.', '<strong>Zeichnungs- & Musterprüfung</strong>: Bewertung anhand von PDF/CAD oder physischen Mustern.'],
       ['Support & Kommunikation', '<strong>Schneller Support aus Tainan</strong>: Direkte Abstimmung und zügige Musterkoordination.', '<strong>Klare RFQ-Struktur</strong>: Strukturierte Anfragefelder für schnellere Angebotserstellung.']
     ],
@@ -188,7 +188,7 @@ window.EXTRA_LANGS = {
       ['Welche Steckverbinder und OEM-Services bietet An-Hong Industrial?', 'Wir fertigen und montieren DC-Stromstecker/-buchsen, 2,5/3,5/6,3 mm Audiostecker sowie GX16-Rundsteckverbinder (2P–8P) in Taiwan.'],
       ['Welche DC-, Audio- und GX16-Abmessungen sind verfügbar?', 'DC-Stecker (0,7×2,5 bis 9/14 mm), Einbau-/Mini-DC-Buchsen (Ø2,1/2,5), TS/TRS-Audiostecker sowie 2P–8P GX16-Verbinder.'],
       ['Unterstützen Sie Zeichnungsprüfung, Musterabgleich und Kitting?', 'Ja. Wir prüfen PDF/CAD-Zeichnungen und physische Muster und liefern kundenspezifische Kits (z. B. GX16-Sets).'],
-      ['Bieten Sie RoHS-/REACH-Unterstützung und elektrische Tests?', 'Ja, inklusive optionaler Durchgangs-, Kurzschluss- und Polaritätsprüfung vor Auslieferung.'],
+      ['Bieten Sie RoHS-/REACH-Dokumentation und elektrische Tests?', 'Ja, wir unterstützen bei der Beschaffung von RoHS-/REACH-Konformitätsdokumenten der Lieferanten (je nach Verfügbarkeit) sowie optionaler Durchgangs-, Kurzschluss- und Polaritätsprüfung.'],
       ['Welche Angaben beschleunigen eine RFQ-Anfrage?', 'Produktserie oder PDF/CAD-Link, geschätzte Menge (Stk.), Einsatzbereich, Polarität sowie Prüf- und Verpackungswünsche.']
     ]
   },
@@ -236,7 +236,7 @@ window.EXTRA_LANGS = {
       'dc-plug-0725': ['Plug de Alimentación DC | 0.7 × 2.5', 'Plug DC de 0.7×2.5mm con punta aislante amarilla, carcasa y terminal.'],
       'dc-plug-1130': ['Plug de Alimentación DC | 1.1 × 3.0', 'Plug DC de precisión 1.1×3.0mm para kits y ensamblaje OEM.'],
       'dc-plug-13535': ['Plug de Alimentación DC | 1.35 × 3.5', 'Plug DC estándar 1.35×3.5mm con acoplamiento y contacto estables.'],
-      'dc-plug-40175': ['Plug de Alimentación DC | 4.0 × 1.75', 'Plug DC estándar 4.0×1.75mm con carcasa sólida y contacto confiable.'],
+      'dc-plug-40175': ['Plug de Alimentación DC | 1.75 × 4.0', 'Plug DC estándar 1.75×4.0mm con carcasa sólida y contacto confiable.'],
       'dc-plug-9mm': ['Plug de Alimentación DC | 9mm & 14mm', 'Plugs DC de 9mm y 14mm para diversos equipos de alimentación y longitudes a medida.'],
       'gx16-2p8p': ['Conector GX16 Macho Corto | 2P–8P', 'Conector circular metálico roscado GX16 macho corto para panel (2P–8P).'],
       'gx16-female': ['Conector GX16 Hembra Largo | 2P–8P', 'Conector circular metálico roscado GX16 hembra largo (2P–8P).'],
@@ -244,7 +244,7 @@ window.EXTRA_LANGS = {
     },
     pillars: [
       ['Compras y Gestión de Costos', '<strong>Integración Integral</strong>: Coordinamos socios de torneado, moldes, inyección y estampado.', '<strong>Red de Manufactura en Taiwán</strong>: Cadena completa desde herramental hasta ensamblaje final.'],
-      ['Ingeniería y Calidad', '<strong>Soporte RoHS y REACH</strong>: Respaldo de cumplimiento para proyectos de exportación.', '<strong>Pruebas de Continuidad y Polaridad</strong>: Verificación eléctrica opcional antes del envío.', '<strong>Acople Roscado GX16</strong>: Seguro contra vibraciones en configuraciones 2P–8P.'],
+      ['Ingeniería y Calidad', '<strong>Documentación RoHS y REACH</strong>: Apoyo en la solicitud y recopilación de documentos de cumplimiento de proveedores (según disponibilidad).', '<strong>Pruebas de Continuidad y Polaridad</strong>: Verificación eléctrica opcional antes del envío.', '<strong>Acople Roscado GX16</strong>: Seguro contra vibraciones en configuraciones 2P–8P.'],
       ['Personalización y Kitting', '<strong>Armado de Kits a Medida</strong>: Juegos GX16 y kits de conector + funda + tuerca.', '<strong>Evaluación por Plano o Muestra</strong>: Revisión de planos PDF/CAD y muestras físicas.'],
       ['Soporte y Comunicación', '<strong>Atención Ágil desde Tainan</strong>: Comunicación directa y coordinación rápida de muestras.', '<strong>RFQ Claro y Rápido</strong>: Campos estructurados para cotizaciones precisas.']
     ],
@@ -252,7 +252,7 @@ window.EXTRA_LANGS = {
       ['¿Qué tipos de conectores y servicios OEM ofrece An-Hong Industrial?', 'Nos especializamos en conectores DC, conectores de audio (2.5/3.5/6.3mm) y conectores circulares GX16 (2P–8P) fabricados y ensamblados en Taiwán.'],
       ['¿Qué especificaciones de conectores DC, Audio y GX16 manejan?', 'Plugs DC (0.7×2.5 a 9/14mm), Jacks DC panel/mini (Ø2.1/2.5), plugs de audio TS/TRS y GX16 de 2P a 8P.'],
       ['¿Ofrecen evaluación de planos, muestras y armado de kits?', 'Sí. Evaluamos planos PDF/CAD o muestras físicas y preparamos kits personalizados para su línea.'],
-      ['¿Cuentan con soporte RoHS/REACH y pruebas eléctricas?', 'Sí, ofrecemos soporte de cumplimiento RoHS y REACH, además de pruebas opcionales de continuidad y polaridad.'],
+      ['¿Cuentan con documentación RoHS/REACH y pruebas eléctricas?', 'Sí, asistimos en la solicitud y entrega de documentación de cumplimiento RoHS y REACH de los proveedores (según disponibilidad), además de pruebas opcionales de continuidad y polaridad.'],
       ['¿Qué datos agilizan una cotización (RFQ)?', 'Indique la serie o enlace PDF/CAD, cantidad estimada (PCS), entorno de uso, polaridad y requisitos de prueba o empaque.']
     ]
   },
@@ -300,7 +300,7 @@ window.EXTRA_LANGS = {
       'dc-plug-0725': ['Fiche d’alimentation DC | 0,7 × 2,5 mm', 'Fiche DC 0,7×2,5 mm avec embout isolant jaune, boîtier et borne nue.'],
       'dc-plug-1130': ['Fiche d’alimentation DC | 1,1 × 3,0', 'Fiche DC de précision 1,1×3,0 mm pour kits et assemblage OEM.'],
       'dc-plug-13535': ['Fiche d’alimentation DC | 1,35 × 3,5', 'Fiche DC standard 1,35×3,5 mm assurant un contact fiable.'],
-      'dc-plug-40175': ['Fiche d’alimentation DC | 4,0 × 1,75', 'Fiche DC standard 4,0×1,75 mm à boîtier robuste et contact stable.'],
+      'dc-plug-40175': ['Fiche d’alimentation DC | 1,75 × 4,0', 'Fiche DC standard 1,75×4,0 mm à boîtier robuste et contact stable.'],
       'dc-plug-9mm': ['Fiche d’alimentation DC | 9 mm & 14 mm', 'Fiches DC de 9 mm et 14 mm pour équipements d’alimentation et longueurs spéciales.'],
       'gx16-2p8p': ['Connecteur GX16 Mâle Court | 2P–8P', 'Connecteur circulaire métallique fileté GX16 mâle court pour panneau (2P–8P).'],
       'gx16-female': ['Connecteur GX16 Femelle Long | 2P–8P', 'Connecteur circulaire métallique fileté GX16 femelle long (2P–8P).'],
@@ -308,7 +308,7 @@ window.EXTRA_LANGS = {
     },
     pillars: [
       ['Achats & Maîtrise des Coûts', '<strong>Sourcing & Assemblage Intégrés</strong> : Coordination de partenaires en tournage, outillage, injection et découpage.', '<strong>Réseau Industriel à Taïwan</strong> : Chaîne complète de l’outillage à l’assemblage final.'],
-      ['Ingénierie & Qualité', '<strong>Support RoHS & REACH</strong> : Accompagnement conformité pour l’export et l’industrie.', '<strong>Tests Continuité & Polarité</strong> : Vérifications électriques optionnelles avant expédition.', '<strong>Verrouillage Fileté GX16</strong> : Résistant aux vibrations en versions 2P–8P.'],
+      ['Ingénierie & Qualité', '<strong>Documentation RoHS & REACH</strong> : Assistance pour demander et collecter les documents de conformité fournisseurs (selon disponibilité).', '<strong>Tests Continuité & Polarité</strong> : Vérifications électriques optionnelles avant expédition.', '<strong>Verrouillage Fileté GX16</strong> : Résistant aux vibrations en versions 2P–8P.'],
       ['Personnalisation & Kitting', '<strong>Kitting sur Mesure</strong> : Ensembles GX16 et kits fiche + manchon + écrou.', '<strong>Étude sur Plan ou Échantillon</strong> : Analyse de plans PDF/CAD et d’échantillons physiques.'],
       ['Support & Réactivité', '<strong>Support Réactif à Tainan</strong> : Échanges rapides et coordination fluide des échantillons.', '<strong>Devis Rapide (RFQ)</strong> : Formulaire structuré pour chiffrage précis.']
     ],
@@ -316,7 +316,7 @@ window.EXTRA_LANGS = {
       ['Quels connecteurs et services OEM propose An-Hong Industrial ?', 'Nous sommes spécialisés dans les connecteurs DC, audio (2,5/3,5/6,3 mm) et circulaires GX16 (2P–8P) assemblés à Taïwan.'],
       ['Quelles dimensions DC, Audio et GX16 sont disponibles ?', 'Fiches DC (0,7×2,5 à 9/14 mm), embases DC panneau/mini (Ø2,1/2,5), fiches audio TS/TRS et GX16 de 2P à 8P.'],
       ['Proposez-vous l’étude sur plan, échantillon et kitting ?', 'Oui, nous évaluons vos plans PDF/CAD ou échantillons physiques et préparons des kits sur mesure.'],
-      ['Offrez-vous le support RoHS/REACH et des tests électriques ?', 'Oui, avec support conformité RoHS/REACH et tests optionnels de continuité et polarité.'],
+      ['Offrez-vous la documentation RoHS/REACH et des tests électriques ?', 'Oui, nous assistons à la collecte des documents de conformité RoHS/REACH auprès des fournisseurs (selon disponibilité), avec tests optionnels de continuité et polarité.'],
       ['Quelles informations accélèrent une demande de devis ?', 'Série ou lien PDF/CAD, quantité estimée (PCS), environnement d’usage, polarité et besoins de test/emballage.']
     ]
   },
@@ -364,7 +364,7 @@ window.EXTRA_LANGS = {
       'dc-plug-0725': ['Spina DC | 0,7 × 2,5', 'Spina DC 0,7×2,5 mm con punta isolante gialla, guscio e terminale nudo.'],
       'dc-plug-1130': ['Spina DC | 1,1 × 3,0', 'Spina DC di precisione 1,1×3,0 mm per kit e assemblaggio OEM.'],
       'dc-plug-13535': ['Spina DC | 1,35 × 3,5', 'Spina DC standard 1,35×3,5 mm per accoppiamento e contatto stabili.'],
-      'dc-plug-40175': ['Spina DC | 4,0 × 1,75', 'Spina DC standard 4,0×1,75 mm con guscio robusto e contatto affidabile.'],
+      'dc-plug-40175': ['Spina DC | 1,75 × 4,0', 'Spina DC standard 1,75×4,0 mm con guscio robusto e contatto affidabile.'],
       'dc-plug-9mm': ['Spina DC | 9 mm & 14 mm', 'Spine DC da 9 mm e 14 mm per alimentatori e lunghezze personalizzate.'],
       'gx16-2p8p': ['Connettore GX16 Maschio Corto | 2P–8P', 'Connettore circolare metallico filettato GX16 maschio corto da pannello (2P–8P).'],
       'gx16-female': ['Connettore GX16 Femmina Lungo | 2P–8P', 'Connettore circolare metallico filettato GX16 femmina lungo (2P–8P).'],
@@ -372,7 +372,7 @@ window.EXTRA_LANGS = {
     },
     pillars: [
       ['Acquisti e Gestione Costi', '<strong>Integrazione Completa</strong>: Coordiniamo partner per tornitura, stampi, iniezione e tranciatura.', '<strong>Rete Produttiva a Taiwan</strong>: Filiera completa dallo stampo all’assemblaggio finale.'],
-      ['Ingegneria e Qualità', '<strong>Supporto RoHS & REACH</strong>: Supporto conformità per progetti export e industriali.', '<strong>Test Continuità e Polarità</strong>: Verifiche elettriche opzionali pre-spedizione.', '<strong>Bloccaggio Filettato GX16</strong>: Resistente alle vibrazioni (2P–8P).'],
+      ['Ingegneria e Qualità', '<strong>Documentazione RoHS & REACH</strong>: Supporto nella richiesta e raccolta dei documenti di conformità dai fornitori (secondo disponibilità).', '<strong>Test Continuità e Polarità</strong>: Verifiche elettriche opzionali pre-spedizione.', '<strong>Bloccaggio Filettato GX16</strong>: Resistente alle vibrazioni (2P–8P).'],
       ['Personalizzazione e Kitting', '<strong>Kitting su Misura</strong>: Set GX16 e kit spina + cappuccio + dado.', '<strong>Valutazione Disegni e Campioni</strong>: Analisi di disegni PDF/CAD e campioni fisici.'],
       ['Supporto e Comunicazione', '<strong>Supporto Rapido da Tainan</strong>: Comunicazione diretta e gestione veloce campioni.', '<strong>RFQ Chiaro e Veloce</strong>: Campi strutturati per preventivi rapidi.']
     ],
@@ -380,7 +380,7 @@ window.EXTRA_LANGS = {
       ['Quali connettori e servizi OEM offre An-Hong Industrial?', 'Siamo specializzati in connettori DC, audio (2,5/3,5/6,3 mm) e circolari GX16 (2P–8P) assemblati a Taiwan.'],
       ['Quali misure DC, Audio e GX16 sono disponibili?', 'Spine DC (0,7×2,5 a 9/14 mm), prese DC da pannello/mini (Ø2,1/2,5), spine audio TS/TRS e GX16 2P–8P.'],
       ['Supportate valutazione disegni, campioni e kitting?', 'Sì, valutiamo disegni PDF/CAD o campioni fisici e prepariamo kit personalizzati.'],
-      ['Offrite supporto RoHS/REACH e test elettrici?', 'Sì, forniamo supporto conformità RoHS/REACH e test opzionali di continuità e polarità.'],
+      ['Offrite documentazione RoHS/REACH e test elettrici?', 'Sì, assistiamo nella richiesta e fornitura della documentazione di conformità RoHS/REACH dei fornitori (secondo disponibilità) e offriamo test opzionali di continuità e polarità.'],
       ['Quali dati accelerano una richiesta di preventivo?', 'Serie o link PDF/CAD, quantità stimata (PCS), ambiente d’uso, polarità e requisiti di test/imballaggio.']
     ]
   },
@@ -428,7 +428,7 @@ window.EXTRA_LANGS = {
       'dc-plug-0725': ['DC 전원 플러그 | 0.7 × 2.5', '노란색 절연 팁, 하우징 및 노출 단자 구성의 0.7×2.5mm DC 플러그.'],
       'dc-plug-1130': ['DC 전원 플러그 | 1.1 × 3.0', '키트 및 맞춤형 OEM 조립용 정밀 1.1×3.0mm DC 전원 플러그.'],
       'dc-plug-13535': ['DC 전원 플러그 | 1.35 × 3.5', '안정적인 체결력과 접촉 성능을 갖춘 표준 1.35×3.5mm DC 플러그.'],
-      'dc-plug-40175': ['DC 전원 플러그 | 4.0 × 1.75', '견고한 하우징과 안정적 접촉을 제공하는 표준 4.0×1.75mm DC 플러그.'],
+      'dc-plug-40175': ['DC 전원 플러그 | 1.75 × 4.0', '견고한 하우징과 안정적 접촉을 제공하는 표준 1.75×4.0mm DC 플러그.'],
       'dc-plug-9mm': ['DC 전원 플러그 | 9mm & 14mm', '다양한 전원 장비 및 맞춤 길이에 대응하는 9mm/14mm DC 플러그.'],
       'gx16-2p8p': ['GX16 단형 수 커넥터 | 2P–8P', '나사 잠금식 GX16 패널 장착용 단형 수(Male) 원형 금속 커넥터(2P–8P).'],
       'gx16-female': ['GX16 장형 암 커넥터 | 2P–8P', '안정적인 체결을 위한 나사 잠금식 GX16 장형 암(Female) 커넥터(2P–8P).'],
@@ -436,7 +436,7 @@ window.EXTRA_LANGS = {
     },
     pillars: [
       ['구매 및 원가 관리', '<strong>원스톱 부품 소싱·조립 통합</strong>: 정밀 선삭, 금형, 사출, 프레스 협력사를 일괄 조율합니다.', '<strong>대만 현지 제조 협력 네트워크</strong>: 대만 현지 협력 네트워크를 통한 일괄 대응.'],
-      ['엔지니어링 및 품질 보증', '<strong>RoHS & REACH 규정 준수 지원</strong>: 해외 수출 및 산업용 프로젝트 대응.', '<strong>도통 및 극성 검사</strong>: 출하 전 선택적 전기 도통·단락·극성 검증 지원.', '<strong>GX16 나사 잠금 구조</strong>: 진동에 강한 금속 나사 체결(2P–8P).'],
+      ['엔지니어링 및 품질 보증', '<strong>RoHS & REACH 규정 서류 지원</strong>: 공급업체의 관련 규정 준수 서류 요청·취합 및 제공 지원(서류 제공 가능 범위 내).', '<strong>도통 및 극성 검사</strong>: 출하 전 선택적 전기 도통·단락·극성 검증 지원.', '<strong>GX16 나사 잠금 구조</strong>: 진동에 강한 금속 나사 체결(2P–8P).'],
       ['맞춤 제작 및 키팅', '<strong>맞춤형 키트 조립</strong>: GX16 세트 및 플러그+부트+너트 키트 포장 제공.', '<strong>도면·샘플 평가</strong>: PDF/CAD 도면 및 실물 샘플 검토 지원.'],
       ['신속한 현지 지원', '<strong>타이난 현지 빠른 대응</strong>: 신속한 커뮤니케이션 및 샘플 조율.', '<strong>명확한 견적(RFQ) 절차</strong>: 체계적인 문의 항목으로 빠른 견적 제공.']
     ],
@@ -444,7 +444,7 @@ window.EXTRA_LANGS = {
       ['어떤 커넥터와 OEM 조립 서비스를 제공하나요?', 'DC 전원 플러그/잭, 2.5/3.5/6.3mm 오디오 플러그, GX16 원형 금속 커넥터(2P–8P)의 대만 제조 및 OEM 조립을 전문으로 합니다.'],
       ['취급하는 DC, 오디오, GX16 규격은 무엇인가요?', 'DC 플러그(0.7×2.5~9/14mm), 패널/미니 DC 잭(Ø2.1/2.5), TS/TRS 오디오 플러그, 2P–8P GX16을 공급합니다.'],
       ['도면 검토, 샘플 매칭 및 키트 포장이 가능한가요?', '네. PDF/CAD 도면 및 실물 샘플 평가와 맞춤형 키트 포장을 지원합니다.'],
-      ['RoHS/REACH 대응 및 전기 검사를 지원하나요?', '네. RoHS/REACH 준수 지원 및 출하 전 도통·극성 검사가 가능합니다.'],
+      ['RoHS/REACH 관련 서류 및 전기 검사를 지원하나요?', '네. 공급업체의 RoHS/REACH 규정 준수 서류 요청 및 취합 지원(제공 가능 범위 내)과 출하 전 도통·극성 검사가 가능합니다.'],
       ['빠른 견적을 위해 어떤 정보를 제공해야 하나요?', '제품 시리즈 또는 PDF/CAD 링크, 예상 수량(PCS), 사용 환경, 극성 및 검사/포장 요건을 알려주세요.']
     ]
   },
@@ -492,7 +492,7 @@ window.EXTRA_LANGS = {
       'dc-plug-0725': ['Штекер питания DC | 0,7 × 2,5', 'Штекер DC 0,7×2,5 мм с жёлтым изолятором, корпусом и контактом.'],
       'dc-plug-1130': ['Штекер питания DC | 1,1 × 3,0', 'Прецизионный штекер DC 1,1×3,0 мм для комплектов и OEM-сборки.'],
       'dc-plug-13535': ['Штекер питания DC | 1,35 × 3,5', 'Стандартный штекер DC 1,35×3,5 мм со стабильным контактом.'],
-      'dc-plug-40175': ['Штекер питания DC | 4,0 × 1,75', 'Стандартный штекер DC 4,0×1,75 мм с прочным корпусом.'],
+      'dc-plug-40175': ['Штекер питания DC | 1,75 × 4,0', 'Стандартный штекер DC 1,75×4,0 мм с прочным корпусом.'],
       'dc-plug-9mm': ['Штекер питания DC | 9 мм & 14 мм', 'Штекеры DC длиной 9 мм и 14 мм для различного оборудования и нестандартной длины на заказ.'],
       'gx16-2p8p': ['Разъём GX16 Короткий (Вилка) | 2P–8P', 'Круглый металлический резьбовой панельный разъём GX16 (2P–8P).'],
       'gx16-female': ['Разъём GX16 Длинный (Розетка) | 2P–8P', 'Круглый металлический резьбовой разъём GX16 (длинная розетка, 2P–8P) для надёжного соединения.'],
@@ -556,7 +556,7 @@ window.EXTRA_LANGS = {
       'dc-plug-0725': ['قابس طاقة DC | 0.7 × 2.5', 'قابس DC بمقاس 0.7×2.5 مم برأس عازل أصفر وغلاف وطرف معدني.'],
       'dc-plug-1130': ['قابس طاقة DC | 1.1 × 3.0', 'قابس DC دقيق بمقاس 1.1×3.0 مم للأطقم وتجميع OEM المخصص.'],
       'dc-plug-13535': ['قابس طاقة DC | 1.35 × 3.5', 'قابس DC قياسي 1.35×3.5 مم لتوصيل مستقر وموثوق.'],
-      'dc-plug-40175': ['قابس طاقة DC | 4.0 × 1.75', 'قابس DC قياسي 4.0×1.75 مم بغلاف متين وتلامس كهربائي ثابت.'],
+      'dc-plug-40175': ['قابس طاقة DC | 1.75 × 4.0', 'قابس DC قياسي 1.75×4.0 مم بغلاف متين وتلامس كهربائي ثابت.'],
       'dc-plug-9mm': ['قابس طاقة DC | 9 مم و14 مم', 'قوابس DC بطول 9 مم و14 مم لمختلف معدات الطاقة والأطوال الخاصة.'],
       'gx16-2p8p': ['موصل GX16 ذكر قصير | 2P–8P', 'موصل معدني دائري ملولب GX16 ذكر قصير للوحات (2P–8P).'],
       'gx16-female': ['موصل GX16 أنثى طويل | 2P–8P', 'موصل معدني دائري ملولب GX16 أنثى طويل لتعشيق آمن (2P–8P).'],
@@ -564,7 +564,7 @@ window.EXTRA_LANGS = {
     },
     pillars: [
       ['المشتريات وإدارة التكاليف', '<strong>توريد وتجميع متكامل</strong>: تنسيق شركاء الخراطة والقوالب والحقن والختم المعدني في تايوان.', '<strong>شبكة تصنيع تايوانية</strong>: سلسلة إمداد متكاملة من القوالب حتى التجميع النهائي.'],
-      ['الهندسة وضمان الجودة', '<strong>دعم RoHS و REACH</strong>: دعم الامتثال البيئي لمشاريع التصدير والصناعة.', '<strong>اختبار الاستمرارية والقطبية</strong>: فحوصات كهربائية اختيارية قبل الشحن.', '<strong>قفل ملولب GX16</strong>: مقاوم للاهتزازات بخيارات 2P–8P.'],
+      ['الهندسة وضمان الجودة', '<strong>وثائق الامتثال RoHS و REACH</strong>: المساعدة في طلب وجمع وتقديم وثائق الامتثال من الموردين (حسب توفر المستندات).', '<strong>اختبار الاستمرارية والقطبية</strong>: فحوصات كهربائية اختيارية قبل الشحن.', '<strong>قفل ملولب GX16</strong>: مقاوم للاهتزازات بخيارات 2P–8P.'],
       ['التخصيص وتجميع الأطقم', '<strong>تجميع أطقم مخصصة</strong>: أطقم GX16 وأطقم القابس والغطاء والصامولة.', '<strong>تقييم الرسومات والعينات</strong>: مراجعة ملفات PDF/CAD والعينات الفعلية.'],
       ['الدعم والتواصل السريع', '<strong>دعم سريع من تاينان</strong>: تواصل مباشر وتنسيق سريع للعينات.', '<strong>نموذج RFQ واضح</strong>: حقول منظمة لتسريع تقديم عروض الأسعار.']
     ],
@@ -572,7 +572,7 @@ window.EXTRA_LANGS = {
       ['ما هي الموصلات وخدمات OEM التي تقدمها شركة An-Hong؟', 'نتخصص في موصلات الطاقة DC، موصلات الصوت (2.5/3.5/6.3 مم)، وموصلات GX16 الدائرية (2P–8P) المصنعة والمجمعة في تايوان.'],
       ['ما هي المقاسات المتوفرة لموصلات DC والصوت و GX16؟', 'قوابس DC من 0.7×2.5 حتى 9/14 مم، مقابس DC (Ø2.1/2.5)، قوابس صوت TS/TRS، وموصلات GX16 من 2P إلى 8P.'],
       ['هل تدعمون تقييم الرسومات والعينات وتجميع الأطقم؟', 'نعم، نراجع رسومات PDF/CAD والعينات الفعلية ونوفر أطقم تجميع مخصصة.'],
-      ['هل توفرون دعم RoHS/REACH والاختبارات الكهربائية؟', 'نعم، نوفر دعم الامتثال لمعايير RoHS/REACH مع اختبارات اختيارية للاستمرارية والقطبية.'],
+      ['هل توفرون وثائق RoHS/REACH والاختبارات الكهربائية؟', 'نعم، نساعد في طلب وجمع وثائق الامتثال لمعايير RoHS/REACH من الموردين (حسب توفرها) مع اختبارات اختيارية للاستمرارية والقطبية.'],
       ['ما المعلومات التي تسرّع الحصول على عرض سعر؟', 'يرجى مشاركة الموديل أو رابط PDF/CAD، الكمية التقديرية، بيئة الاستخدام، القطبية ومتطلبات الاختبار والتغليف.']
     ]
   },
@@ -620,7 +620,7 @@ window.EXTRA_LANGS = {
       'dc-plug-0725': ['Plugue de Alimentação DC | 0,7 × 2,5', 'Plugue DC 0,7×2,5 mm com ponta isolante amarela, capa e terminal exposto.'],
       'dc-plug-1130': ['Plugue de Alimentação DC | 1,1 × 3,0', 'Plugue DC de precisão 1,1×3,0 mm para kits e montagem OEM.'],
       'dc-plug-13535': ['Plugue de Alimentação DC | 1,35 × 3,5', 'Plugue DC padrão 1,35×3,5 mm para encaixe e contato estáveis.'],
-      'dc-plug-40175': ['Plugue de Alimentação DC | 4,0 × 1,75', 'Plugue DC padrão 4,0×1,75 mm com corpo sólido e contato confiável.'],
+      'dc-plug-40175': ['Plugue de Alimentação DC | 1,75 × 4,0', 'Plugue DC padrão 1,75×4,0 mm com corpo sólido e contato confiável.'],
       'dc-plug-9mm': ['Plugue de Alimentação DC | 9 mm & 14 mm', 'Plugues DC de 9 mm e 14 mm para fontes e comprimentos sob medida.'],
       'gx16-2p8p': ['Conector GX16 Macho Curto | 2P–8P', 'Conector circular metálico roscado GX16 macho curto para painel (2P–8P).'],
       'gx16-female': ['Conector GX16 Fêmea Longo | 2P–8P', 'Conector circular metálico roscado GX16 fêmea longo (2P–8P).'],
@@ -628,7 +628,7 @@ window.EXTRA_LANGS = {
     },
     pillars: [
       ['Compras e Gestão de Custos', '<strong>Integração Completa</strong>: Coordenamos parceiros de torneamento, ferramentaria, injeção e estamparia.', '<strong>Rede de Manufatura em Taiwan</strong>: Cadeia completa da ferramenta à montagem final.'],
-      ['Engenharia e Qualidade', '<strong>Suporte RoHS & REACH</strong>: Apoio de conformidade para exportação e indústria.', '<strong>Testes de Continuidade e Polaridade</strong>: Verificação elétrica opcional antes do envio.', '<strong>Trava Roscada GX16</strong>: Resistente a vibrações (2P–8P).'],
+      ['Engenharia e Qualidade', '<strong>Documentação RoHS & REACH</strong>: Apoio na solicitação e coleta de documentos de conformidade dos fornecedores (conforme disponibilidade).', '<strong>Testes de Continuidade e Polaridade</strong>: Verificação elétrica opcional antes do envio.', '<strong>Trava Roscada GX16</strong>: Resistente a vibrações (2P–8P).'],
       ['Customização e Kitting', '<strong>Kits Sob Medida</strong>: Conjuntos GX16 e kits plugue + capa + porca.', '<strong>Avaliação por Desenho ou Amostra</strong>: Análise de PDF/CAD e amostras físicas.'],
       ['Suporte e Comunicação', '<strong>Atendimento Ágil de Tainan</strong>: Comunicação direta e coordenação rápida de amostras.', '<strong>RFQ Claro e Rápido</strong>: Campos estruturados para cotações ágeis.']
     ],
@@ -636,7 +636,7 @@ window.EXTRA_LANGS = {
       ['Quais conectores e serviços OEM a An-Hong Industrial oferece?', 'Somos especializados em conectores DC, conectores de áudio (2,5/3,5/6,3 mm) e conectores circulares GX16 (2P–8P) montados em Taiwan.'],
       ['Quais especificações DC, Áudio e GX16 estão disponíveis?', 'Plugues DC (0,7×2,5 a 9/14 mm), jacks DC painel/mini (Ø2,1/2,5), plugues de áudio TS/TRS e GX16 de 2P a 8P.'],
       ['Vocês avaliam desenhos, amostras e montam kits?', 'Sim, analisamos desenhos PDF/CAD ou amostras físicas e fornecemos kits personalizados.'],
-      ['Oferecem suporte RoHS/REACH e testes elétricos?', 'Sim, oferecemos suporte RoHS/REACH e testes opcionais de continuidade e polaridade.'],
+      ['Oferecem documentação RoHS/REACH e testes elétricos?', 'Sim, auxiliamos na solicitação e fornecimento de documentação de conformidade RoHS/REACH dos fornecedores (conforme disponibilidade) e testes opcionais de continuidade e polaridade.'],
       ['Quais dados agilizam um orçamento (RFQ)?', 'Informe a série ou link PDF/CAD, quantidade estimada (PCS), ambiente de uso, polaridade e requisitos de teste/embalagem.']
     ]
   }
